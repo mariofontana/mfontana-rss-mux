@@ -1,0 +1,1134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Mario&#x27;s Daily Stream</title>
+  <updated>2026-12-26T09:30:42.437377+00:00</updated>
+  <id>https://mariofontana.github.io/mfontana-rss-mux/feed.xml</id>
+  <link rel="self" href="https://mariofontana.github.io/mfontana-rss-mux/feed.xml"/>
+  <author><name>Mario Fontana</name></author>
+  <entry>
+    <title>Connect and configure an agent for Teams and Microsoft Copilot - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-add-bot-to-microsoft-teams"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-add-bot-to-microsoft-teams</id>
+    <updated>2026-12-25T01:03:00+00:00</updated>
+    <published>2026-12-25T01:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Connect and configure an agent for Teams and Microsoft Copilot Summarize this article for me In this article Note This article describes features used in agents or agent flows powered by the standard harness. This article describes the Copilot Studio process for making an agent available in.]]></summary>
+  </entry>
+  <entry>
+    <title>Copilot Cowork common questions</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq"/>
+    <id>https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq</id>
+    <updated>2026-12-25T01:03:00+00:00</updated>
+    <published>2026-12-25T01:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Frequently asked questions about Cowork in Microsoft Copilot.]]></summary>
+  </entry>
+  <entry>
+    <title>Agent in a day - Online Workshop - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/"/>
+    <id>https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/</id>
+    <updated>2026-12-24T18:09:00+00:00</updated>
+    <published>2026-12-24T18:09:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Agent in a day - Online workshop At a glance Level Beginner Skill &nbsp; Product Microsoft Copilot Role App Maker Business User Functional Consult... In this learning path you'll complete hands on activities for building and customizing agents in Microsoft 365 Copilot Chat and Microsoft.]]></summary>
+  </entry>
+  <entry>
+    <title>Study guide for Exam AB-620: Designing and Building Integrated AI Solutions in Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620"/>
+    <id>https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620</id>
+    <updated>2026-12-22T23:32:00+00:00</updated>
+    <published>2026-12-22T23:32:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Study guide for Exam AB-620: Designing and Building Integrated AI Solutions in Copilot Studio Summarize this article for me In this article Tip A new Practice Assessment experience is available on AI Skills Navigator that more closely aligns with the exam experience. Purpose ... Study guide.]]></summary>
+  </entry>
+  <entry>
+    <title>About agents powered by the Microsoft Copilot harness - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview</id>
+    <updated>2026-12-22T19:04:00+00:00</updated>
+    <published>2026-12-22T19:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt About agents powered by the Microsoft Copilot harness Summarize this article for me In this article The Microsoft Copilot harness is a redesigned authoring and runtime environment for building AI agents.  ... natural-language-first approach to agent creation, a unified single-surface.]]></summary>
+  </entry>
+  <entry>
+    <title>Add tools to custom agents - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-tools-custom-agent"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-tools-custom-agent</id>
+    <updated>2026-12-22T19:04:00+00:00</updated>
+    <published>2026-12-22T19:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Extend your Microsoft Copilot Studio agent with tools to automatically respond to users with generative answers.]]></summary>
+  </entry>
+  <entry>
+    <title>Develop Unit Tests using GitHub Copilot Tools - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/develop-unit-tests-using-github-copilot-tools/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/develop-unit-tests-using-github-copilot-tools/</id>
+    <updated>2026-12-21T23:29:00+00:00</updated>
+    <published>2026-12-21T23:29:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[This module explores using GitHub Copilot and GitHub Copilot Chat to create unit tests. Exercises provide practical experience creating unit test projects and running unit tests in Visual Studio Code.]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft Dragon Copilot documentation</title>
+    <link href="https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/"/>
+    <id>https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/</id>
+    <updated>2026-12-21T21:51:00+00:00</updated>
+    <published>2026-12-21T21:51:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Microsoft Dragon Copilot documentation Reduce administrative burden, accelerate clinical documentation and streamline care delivery with Dragon Copilot, a secure, extensible AI workspace that integrates seamlessly across workflows.  ...ligent, role-based experiences that automateMicrosoft.]]></summary>
+  </entry>
+  <entry>
+    <title>Azure Functions Hosted Skills, Meet The Squish</title>
+    <link href="https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"/>
+    <id>https://devblogs.microsoft.com/?p=22879</id>
+    <updated>2026-12-21T20:00:00+00:00</updated>
+    <published>2026-12-21T20:00:00+00:00</published>
+    <author><name>Microsoft for Developers</name></author>
+    <summary type="html"><![CDATA[<p>Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic.</p>
+<p>The post <a href="https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/">Azure Functions Hosted Skills, Meet The Squish</a> appeared first on <a href="https://devblogs.microsoft.com">Microsoft for Developers</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Create a skill for an agent (Microsoft Copilot) - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-create"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-create</id>
+    <updated>2026-12-21T19:04:00+00:00</updated>
+    <published>2026-12-21T19:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Create a skill for an agent (Microsoft Copilot) Summarize this article for me In this article You can create custom skills for your agent from the Build tab, either from scratch or with help from Copilot. Skills define reusable capabilities that the ag... Agents powered by the Microsoft.]]></summary>
+  </entry>
+  <entry>
+    <title>Manage Copilot Code for your organization</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/code/code-admin"/>
+    <id>https://learn.microsoft.com/en-us/copilot/code/code-admin</id>
+    <updated>2026-12-21T19:03:00+00:00</updated>
+    <published>2026-12-21T19:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Manage Copilot Code for your organization Summarize this article for me In this article The Code tab in Microsoft Copilot lets people in your organization build working software from a plain-language description, on their own device or in the cloud.  ...he controls you use to govern how.]]></summary>
+  </entry>
+  <entry>
+    <title>Secure by design: Share smart, govern with confidence with SharePoint Embedded – Part 3</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26623</id>
+    <updated>2026-12-21T18:00:26+00:00</updated>
+    <published>2026-12-21T18:00:26+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>With this three-part series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside your own Microsoft 365 tenant, under your policies, your identities and your audit log. We take you through the full path: container types, registration and consent, the layered authorization [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3/">Secure by design: Share smart, govern with confidence with SharePoint Embedded &#8211; Part 3</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust</title>
+    <link href="https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55905</id>
+    <updated>2026-12-21T14:00:00+00:00</updated>
+    <published>2026-12-21T14:00:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/">GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Introduction to Copilot Spaces - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/introduction-copilot-spaces/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/introduction-copilot-spaces/</id>
+    <updated>2026-12-21T08:29:00+00:00</updated>
+    <published>2026-12-21T08:29:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to use GitHub Copilot Spaces to get context-aware, reliable answers, configure custom instructions, and optimize interactions for repositories, issues, and pull requests.]]></summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/</id>
+    <updated>2026-12-21T08:29:00+00:00</updated>
+    <published>2026-12-21T08:29:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App explore the versatile integration of GitHub's AI-powered coding assistance across your entire development workflow. It covers effective use of Copilot's auto-suggestions and multiple panes in IDEs, using natural language interactions in Copilot Chat, and streamlining command-line workflows. The guide delves into optimizing prompts, understanding context-aware code generation, and customizing Copilot's behavior to accelerate code changes and automate routine development tasks across different coding environments.]]></summary>
+  </entry>
+  <entry>
+    <title>Make space for smarter AI: curate, clean, and optimize your Dataverse data</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135994</id>
+    <updated>2026-12-18T19:41:42+00:00</updated>
+    <published>2026-12-18T19:41:42+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p> Dataverse storage for agent activity. Choose actions that match your data's purpose. Three choices: keep data needed for active work, retain required history, or remove data with no remaining business or compliance need.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/">Make space for smarter AI: curate, clean, and optimize your Dataverse data</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Get started with Copilot Cowork</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/cowork/get-started"/>
+    <id>https://learn.microsoft.com/en-us/copilot/cowork/get-started</id>
+    <updated>2026-12-18T19:11:00+00:00</updated>
+    <published>2026-12-18T19:11:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Get started with Copilot Cowork Summarize this article for me In this article Microsoft Copilot Cowork allows you to describe what you need—draft an email, build a spreadsheet, schedule a meeting, build an app—and Cowork handles it.  ...365 CopilotCowork works in your browser at.]]></summary>
+  </entry>
+  <entry>
+    <title>Manage Copilot Cowork for your organization</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance"/>
+    <id>https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance</id>
+    <updated>2026-12-18T19:11:00+00:00</updated>
+    <published>2026-12-18T19:11:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Manage Copilot Cowork for your organization Summarize this article for me In this article Learn how to manage plugins, models, browser use, security and compliance, and usage-based billing in Copilot Cowork. Important This article describes worldwide administration. Learn about government.]]></summary>
+  </entry>
+  <entry>
+    <title>Deploy the unified Microsoft Copilot application</title>
+    <link href="https://learn.microsoft.com/en-us/windows/client-management/deploy-unified-copilot-app"/>
+    <id>https://learn.microsoft.com/en-us/windows/client-management/deploy-unified-copilot-app</id>
+    <updated>2026-12-18T18:36:00+00:00</updated>
+    <published>2026-12-18T18:36:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Deploy the unified Microsoft Copilot application Summarize this article for me In this article Note The Microsoft 365 Copilot app is now called Microsoft Copilot. The unified Microsoft Copilot application replaces the Microsoft 365 Copilot app and the consumer Microsoft Copilot app with a.]]></summary>
+  </entry>
+  <entry>
+    <title>Strengthening security through modernization</title>
+    <link href="https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55923</id>
+    <updated>2026-12-18T17:00:25+00:00</updated>
+    <published>2026-12-18T17:00:25+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p> Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/">Strengthening security through modernization</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Overview of Copilot UX components</title>
+    <link href="https://learn.microsoft.com/en-us/sharepoint/dev/spfx/copilot/overview-copilot-apps"/>
+    <id>https://learn.microsoft.com/en-us/sharepoint/dev/spfx/copilot/overview-copilot-apps</id>
+    <updated>2026-12-18T16:46:00+00:00</updated>
+    <published>2026-12-18T16:46:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Use Copilot UX components to build Microsoft 365 Copilot declarative agents with custom interactive UI, hosted automatically in your tenant, using familiar SharePoint Framework tools.]]></summary>
+  </entry>
+  <entry>
+    <title>Power Platform Git integration support for Power Pages</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135904</id>
+    <updated>2026-12-18T12:27:02+00:00</updated>
+    <published>2026-12-18T12:27:02+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>We&#8217;re excited to announce the general availability of Power Platform Git integration for Power Pages. You can connect a Power Pages site in the development environment to an Azure DevOps Git repository, then commit site changes and pull your teammates&#8217; work from the Source control page of a solution.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/">Power Platform Git integration support for Power Pages</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Get Ready to Work with Microsoft Copilot - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/get-ready-work-microsoft-365-copilot/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/get-ready-work-microsoft-365-copilot/</id>
+    <updated>2026-12-18T00:10:00+00:00</updated>
+    <published>2026-12-18T00:10:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Get ready to work with Microsoft Copilot Intermediate Administrator Business User Functional Consultant Solution Architect Technology Manager Microsoft 365 Office 365 Explore how Microsoft Copilot grounds responses in your organizational data and the... Learning objectives By the end of.]]></summary>
+  </entry>
+  <entry>
+    <title>What Really Happens When You Add a Model-Driven App to a Solution?</title>
+    <link href="https://devblogs.microsoft.com/powerplatform/what-really-happens-when-you-add-a-model-driven-app-to-a-solution/"/>
+    <id>https://devblogs.microsoft.com/powerplatform/?p=2179</id>
+    <updated>2026-12-17T22:35:59+00:00</updated>
+    <published>2026-12-17T22:35:59+00:00</published>
+    <author><name>Power Platform Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>Why a model-driven app should be treated as a graph of Dataverse components and dependencies, and how that model improves packaging and troubleshooting. You built a model-driven app and now want to move it to another environment. The workflow sounds straightforward: add the app to a solution, export it, import it, and publish. Then additional [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/powerplatform/what-really-happens-when-you-add-a-model-driven-app-to-a-solution/">What Really Happens When You Add a Model-Driven App to a Solution?</a> appeared first on <a href="https://devblogs.microsoft.com/powerplatform">Power Platform Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Set Up Your Development Environment for a Microsoft 365 Copilot Plugin</title>
+    <link href="https://learn.microsoft.com/en-us/plugins/prerequisites"/>
+    <id>https://learn.microsoft.com/en-us/plugins/prerequisites</id>
+    <updated>2026-12-17T21:07:00+00:00</updated>
+    <published>2026-12-17T21:07:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Prepare the environments, accounts, tools, identities, permissions, and services required to build or reuse Microsoft 365 Copilot plugin components.]]></summary>
+  </entry>
+  <entry>
+    <title>Upcoming security change to Microsoft Graph PowerShell interactive sign-in</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26687</id>
+    <updated>2026-12-17T18:31:52+00:00</updated>
+    <published>2026-12-17T18:31:52+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>Microsoft is strengthening browser-based interactive sign-in for the default Microsoft Graph PowerShell application. Starting February 23, 2027, we will require a secure browser response that restricts authorization codes from being returned in localhost URL query strings. If you use Microsoft Graph PowerShell version 2.36.0 or earlier with browser-based interactive sign-in through Microsoft&#8217;s default application, you [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/">Upcoming security change to Microsoft Graph PowerShell interactive sign-in</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale</title>
+    <link href="https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55735</id>
+    <updated>2026-12-17T17:00:00+00:00</updated>
+    <published>2026-12-17T17:00:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/">Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Introducing near real-time data refresh for Power Pages</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135980</id>
+    <updated>2026-12-17T08:49:20+00:00</updated>
+    <published>2026-12-17T08:49:20+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>Keeping information up to date is essential for delivering seamless digital experiences. When data changes in Dataverse, customers and partners interacting with your Power Pages website expect to see those updates without unnecessary delays. We&#8217;re introducing near-real-time server-side cache invalidation for Power Pages to close this gap for changes made outside the website.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/">Introducing near real-time data refresh for Power Pages</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Copilot Credit P3 - Microsoft Cost Management</title>
+    <link href="https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/copilot-credit-p3"/>
+    <id>https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/copilot-credit-p3</id>
+    <updated>2026-12-16T23:17:00+00:00</updated>
+    <published>2026-12-16T23:17:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Optimize Copilot Credit costs with a pre-purchase plan Summarize this article for me In this article Important Changes to Copilot Credit pre-purchase plan availability starting January 1, 2027 Starting January 1, 2027, new purchases of Copilot Credit pre-purchase plans will be available.]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft Copilot update policies for Windows</title>
+    <link href="https://learn.microsoft.com/en-us/windows/client-management/copilot-update-policy-control"/>
+    <id>https://learn.microsoft.com/en-us/windows/client-management/copilot-update-policy-control</id>
+    <updated>2026-12-16T21:34:00+00:00</updated>
+    <published>2026-12-16T21:34:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Use the following policies to control how and when Microsoft Copilot is updated.]]></summary>
+  </entry>
+  <entry>
+    <title>Sovereignty you can verify: How Microsoft and Intel® build trust into every layer</title>
+    <link href="https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55829</id>
+    <updated>2026-12-16T21:00:00+00:00</updated>
+    <published>2026-12-16T21:00:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/">Sovereignty you can verify: How Microsoft and Intel® build trust into every layer</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Ignite 2026 recap: building AI agents that work with your team</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26676</id>
+    <updated>2026-12-16T19:48:10+00:00</updated>
+    <published>2026-12-16T19:48:10+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>At Microsoft Ignite 2026, Natalie, Umang and Ricky from the Teams Agent Platform team showed what developers can build when AI agents work as teammates in Microsoft Teams, inside the conversations where teams make decisions and get work done. For the full list of announcements, read the Ignite feature release blog.  Agents that participate in [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team/">Ignite 2026 recap: building AI agents that work with your team </a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Work IQ in Microsoft Copilot Studio (Microsoft Copilot) (preview) - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/add-work-iq"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/add-work-iq</id>
+    <updated>2026-12-16T19:05:00+00:00</updated>
+    <published>2026-12-16T19:05:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to connect and configure Work IQ in Microsoft Copilot Studio, select workloads for your agent, and turn on preview workloads.]]></summary>
+  </entry>
+  <entry>
+    <title>Start building - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-first-bot"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-first-bot</id>
+    <updated>2026-12-16T19:05:00+00:00</updated>
+    <published>2026-12-16T19:05:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Discover what you can build in Microsoft Copilot Studio from the home page—agents, workflows, and agent flows—and find the right place to start.]]></summary>
+  </entry>
+  <entry>
+    <title>Share agents with other users - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-share-bots"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-share-bots</id>
+    <updated>2026-12-16T19:05:00+00:00</updated>
+    <published>2026-12-16T19:05:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Share Microsoft Copilot Studio agents with other users, assign security roles to users, and work together.]]></summary>
+  </entry>
+  <entry>
+    <title>Copilot Agent Kit overview - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/kit-overview"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/kit-overview</id>
+    <updated>2026-12-16T19:05:00+00:00</updated>
+    <published>2026-12-16T19:05:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Discover Power CAT Copilot Agent Kit, a comprehensive set of tools to develop, govern, test, and optimize custom agents using AI and large language models.]]></summary>
+  </entry>
+  <entry>
+    <title>Build and manage an agent - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/build-manage-no-code-copilot-agent-sharepoint/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/build-manage-no-code-copilot-agent-sharepoint/</id>
+    <updated>2026-12-16T18:08:00+00:00</updated>
+    <published>2026-12-16T18:08:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[This module guides you through the foundational concepts and practical steps required to create, test, and manage agents in Microsoft Copilot Chat and SharePoint.]]></summary>
+  </entry>
+  <entry>
+    <title>Every Word Counts: Capturing Agent Conversations at Runtime</title>
+    <link href="https://microsoft.github.io/mcscatblog/posts/capture-conversation-transcript-at-runtime/"/>
+    <id>https://microsoft.github.io/mcscatblog/posts/capture-conversation-transcript-at-runtime/</id>
+    <updated>2026-12-16T07:00:00+00:00</updated>
+    <published>2026-12-16T07:00:00+00:00</published>
+    <author><name>The Custom Engine</name></author>
+    <summary type="html"><![CDATA[Two patterns for passing the conversation of a Microsoft Copilot harness agent to tickets, cases, CRM records and other downstream systems while the conversation is still running, plus a custom-client alternative.]]></summary>
+  </entry>
+  <entry>
+    <title>Overview of Copilot in Fabric - Microsoft Fabric</title>
+    <link href="https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-overview"/>
+    <id>https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-overview</id>
+    <updated>2026-12-16T06:04:00+00:00</updated>
+    <published>2026-12-16T06:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt What is Copilot in Fabric. Summarize this article for me In this article Copilot and other generative AI features in preview bring new ways to transform and analyze data, ... Copilot in Microsoft Fabric is a generative AI assistive technology that aims to enhance the data analytics.]]></summary>
+  </entry>
+  <entry>
+    <title>Copilot and Agent admin settings - Microsoft Fabric</title>
+    <link href="https://learn.microsoft.com/en-us/fabric/admin/service-admin-portal-copilot"/>
+    <id>https://learn.microsoft.com/en-us/fabric/admin/service-admin-portal-copilot</id>
+    <updated>2026-12-16T06:04:00+00:00</updated>
+    <published>2026-12-16T06:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Settings enabled by default Users can use Copilot and other features powered by Azure OpenAI Capacities can be designated as Copilot in Fabric capacities Users can use Power BI Desktop for Apps (preview) Settings disabled by default Users can use Copilot, AI Agents and other AI experiences powered by OpenAI as a Microsoft Subprocessor Data sent to.]]></summary>
+  </entry>
+  <entry>
+    <title>What&#x27;s new in Copilot Studio - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new</id>
+    <updated>2026-12-16T01:04:00+00:00</updated>
+    <published>2026-12-16T01:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt What's new in Copilot Studio Summarize this article for me In this article This article provides resources to learn about new features in Copilot Studio. Released versions Get an overview of new capabilities in the Roadmap. October 2026 (Preview) Build agents powered by the new Customer.]]></summary>
+  </entry>
+  <entry>
+    <title>Select a primary AI model for your agent - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model</id>
+    <updated>2026-12-16T01:04:00+00:00</updated>
+    <published>2026-12-16T01:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Copilot Studio AI model selection lets you choose a primary model for orchestration and compare availability, retirement dates, and admin controls.]]></summary>
+  </entry>
+  <entry>
+    <title>Release Notes for Microsoft 365 Copilot</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/improve/release-notes"/>
+    <id>https://learn.microsoft.com/en-us/copilot/improve/release-notes</id>
+    <updated>2026-12-16T00:46:00+00:00</updated>
+    <published>2026-12-16T00:46:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Lists the features that reach General Availability in each release of Microsoft 365 Copilot.]]></summary>
+  </entry>
+  <entry>
+    <title>This is HR’s moment: Why Chief People Officers need to lead</title>
+    <link href="https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129532</id>
+    <updated>2026-12-15T22:55:53+00:00</updated>
+    <published>2026-12-15T22:55:53+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transformation for Chief People Officers.</p>
+<p>The post <a href="https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050">This is HR&#8217;s moment: Why Chief People Officers need to lead</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Designing Model-Driven Apps for ALM from Day One</title>
+    <link href="https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/"/>
+    <id>https://devblogs.microsoft.com/powerplatform/?p=2171</id>
+    <updated>2026-12-15T20:57:51+00:00</updated>
+    <published>2026-12-15T20:57:51+00:00</published>
+    <author><name>Power Platform Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>Ten practical architecture principles for making model-driven apps deployable, configurable, secure, and upgradeable before the first production release. Most model-driven apps begin with a problem, not an enterprise ALM program. Someone creates tables, forms, views, an app, and perhaps a flow. Then the application becomes useful, more users arrive, and someone asks how it will [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one/">Designing Model-Driven Apps for ALM from Day One</a> appeared first on <a href="https://devblogs.microsoft.com/powerplatform">Power Platform Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Get started with Copilot Code</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/code/get-started"/>
+    <id>https://learn.microsoft.com/en-us/copilot/code/get-started</id>
+    <updated>2026-12-15T19:07:00+00:00</updated>
+    <published>2026-12-15T19:07:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Get started with Copilot Code Summarize this article for me In this article Copilot Code lets you describe the software you want—a dashboard, an internal tool, a website, or a script—and builds it for you. This article walks you through opening the Code tab in Microsoft Copilot, starting.]]></summary>
+  </entry>
+  <entry>
+    <title>AI for small businesses: Start small, grow smart, stay secure</title>
+    <link href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/15/ai-for-small-businesses-start-small-grow-smart-stay-secure/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129439</id>
+    <updated>2026-12-15T16:00:00+00:00</updated>
+    <published>2026-12-15T16:00:00+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>Pick a job your team does every week, decide what AI can see, and measure what it gives your people room to take on next.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/15/ai-for-small-businesses-start-small-grow-smart-stay-secure/">AI for small businesses: Start small, grow smart, stay secure</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Secure by design: Stay in control of ISV app access – Part 2</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26615</id>
+    <updated>2026-12-15T14:00:30+00:00</updated>
+    <published>2026-12-15T14:00:30+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside the Microsoft 365 consuming tenant, under your policies, your identities, and your audit log. We take you through the full path: container types, registration and consent, [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/">Secure by design: Stay in control of ISV app access &#8211; Part 2</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Copilot Code</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/code/"/>
+    <id>https://learn.microsoft.com/en-us/copilot/code/</id>
+    <updated>2026-12-15T01:03:00+00:00</updated>
+    <published>2026-12-15T01:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Copilot Code Summarize this article for me In this article The Code tab in Microsoft Copilot turns what you describe into working software. You explain the outcome you want—a dashboard, an internal tool, a static website, a data transform, or a script—and Copilot Code builds it, shows you a.]]></summary>
+  </entry>
+  <entry>
+    <title>Use Copilot Code</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/code/use-code"/>
+    <id>https://learn.microsoft.com/en-us/copilot/code/use-code</id>
+    <updated>2026-12-15T01:03:00+00:00</updated>
+    <published>2026-12-15T01:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Use Copilot Code Summarize this article for me In this article Copilot Code builds working software from your description. This article covers the main tasks: describing what to build, previewing and iterating on the result, working with your files and data, running locally or in the cloud,.]]></summary>
+  </entry>
+  <entry>
+    <title>Standard harness licensing - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing</id>
+    <updated>2026-12-14T19:04:00+00:00</updated>
+    <published>2026-12-14T19:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Licensing for agents powered by the standard harness Summarize this article for me In this article Note This article describes features used in agents or agent flows powered by the standard harness. This article covers licensing details for agents powered by the standard harness. Important.]]></summary>
+  </entry>
+  <entry>
+    <title>Manage Scheduled Prompts for Microsoft Copilot</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts"/>
+    <id>https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts</id>
+    <updated>2026-12-14T18:37:00+00:00</updated>
+    <published>2026-12-14T18:37:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to manage scheduled prompts in Microsoft Copilot. Configure admin controls, maintain compliance, and automate workflows effectively.]]></summary>
+  </entry>
+  <entry>
+    <title>The path from AI spend to AI value runs through your infrastructure</title>
+    <link href="https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55762</id>
+    <updated>2026-12-14T17:00:00+00:00</updated>
+    <published>2026-12-14T17:00:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/">The path from AI spend to AI value runs through your infrastructure</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Accelerating Frontier Transformation: Bend the curve on innovation</title>
+    <link href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/14/accelerating-frontier-transformation-bend-the-curve-on-innovation/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129374</id>
+    <updated>2026-12-14T16:00:00+00:00</updated>
+    <published>2026-12-14T16:00:00+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>AI helps organizations accelerate innovation, expand opportunities, and turn ideas into meaningful outcomes through trust and human expertise.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/14/accelerating-frontier-transformation-bend-the-curve-on-innovation/">Accelerating Frontier Transformation: Bend the curve on innovation</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>The Case of the Duplicate Agents</title>
+    <link href="https://microsoft.github.io/mcscatblog/posts/the-case-of-the-duplicate-agents/"/>
+    <id>https://microsoft.github.io/mcscatblog/posts/the-case-of-the-duplicate-agents/</id>
+    <updated>2026-12-14T15:42:31+00:00</updated>
+    <published>2026-12-01T00:00:00+00:00</published>
+    <author><name>The Custom Engine</name></author>
+    <summary type="html"><![CDATA[A customer-inspired investigation into duplicate agent listings in Copilot, maker sharing, org publishing, and choosing who manages distribution.]]></summary>
+  </entry>
+  <entry>
+    <title>Use Application Insights for Monitoring Power Pages Server Activity (Preview)</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135951</id>
+    <updated>2026-12-14T15:00:48+00:00</updated>
+    <published>2026-12-14T15:00:48+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>When a website experiences errors or slow performance, administrators and developers need visibility into server-side activity to quickly identify issues, understand their root causes, and improve site reliability. We&#8217;re introducing Application Insights integration for Power Pages in preview.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/">Use Application Insights for Monitoring Power Pages Server Activity (Preview)</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot meets Microsoft IQ!</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26652</id>
+    <updated>2026-12-14T10:36:31+00:00</updated>
+    <published>2026-12-14T10:36:31+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an AI-assisted development session, while respecting your existing permissions. You no longer need to copy [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/">GitHub Copilot meets Microsoft IQ!</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Get More Done with Copilot Cowork - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/</id>
+    <updated>2026-12-11T00:11:00+00:00</updated>
+    <published>2026-12-11T00:11:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Documentation index: https://learn.microsoft.com/llms.txt Get more done with Copilot Cowork Beginner Business User Business Owner Microsoft Copilot Microsoft 365 Microsoft 365 Apps Copilot Cowork carries out tasks on your behalf across Microsoft 365. Learning objectives After completing this module, you'll be able to: Differentiate Copilot Chat,.]]></summary>
+  </entry>
+  <entry>
+    <title>Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26187</id>
+    <updated>2026-12-10T20:00:03+00:00</updated>
+    <published>2026-12-10T20:00:03+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>Office.js is now available from a new CDN endpoint on the .microsoft domain with more secure defaults, helping simplify allow list coordination with IT admins and making it easier to deploy add-ins to enterprise customers.</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/">Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Connect to the Microsoft Copilot Dashboard for Microsoft 365 customers</title>
+    <link href="https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-dashboard"/>
+    <id>https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-dashboard</id>
+    <updated>2026-12-09T21:35:00+00:00</updated>
+    <published>2026-12-09T21:35:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Connect to the Microsoft Copilot Dashboard for Microsoft 365 customers Summarize this article for me In this article Note The Microsoft Copilot Dashboard in Viva Insights is available to customers with a Microsoft 365 or Office 365 business or enterprise subscription and an active Exchange Online account, but isn't supported for users with.]]></summary>
+  </entry>
+  <entry>
+    <title>Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</title>
+    <link href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55747</id>
+    <updated>2026-12-09T18:00:00+00:00</updated>
+    <published>2026-12-09T18:00:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365</title>
+    <link href="https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started"/>
+    <id>https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started</id>
+    <updated>2026-12-09T13:04:00+00:00</updated>
+    <published>2026-12-09T13:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn about intelligent AI agents, Copilot experiences, and built‑in AI capabilities and features in Dynamics 365 apps and solutions. Includes ERP and CRM apps such as Sales, Customer Service, Finance, Supply Chain, Business Central, Field Service, Customer Insights, and Commerce.]]></summary>
+  </entry>
+  <entry>
+    <title>Learn about retention for Copilot and AI apps</title>
+    <link href="https://learn.microsoft.com/en-us/purview/retention-policies-copilot"/>
+    <id>https://learn.microsoft.com/en-us/purview/retention-policies-copilot</id>
+    <updated>2026-12-08T23:32:00+00:00</updated>
+    <published>2026-12-08T23:32:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn about retention for Copilot & AI apps Summarize this article for me In this article Microsoft Purview service description Note Previously, messages from Microsoft 365 Copilot and Microsoft 365 Copilot Chat were automatically included in the retention policy location named Teams chats and Copilot interactions because they were retained and.]]></summary>
+  </entry>
+  <entry>
+    <title>Audit logs for Copilot and AI applications</title>
+    <link href="https://learn.microsoft.com/en-us/purview/audit-copilot"/>
+    <id>https://learn.microsoft.com/en-us/purview/audit-copilot</id>
+    <updated>2026-12-08T23:32:00+00:00</updated>
+    <published>2026-12-08T23:32:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Audit logs for Copilot and AI applications Summarize this article for me In this article This article provides an overview of audit logs generated for user interactions and admin activities related to Microsoft Copilot and AI applications. If your organization enables auditing, you don't need to take extra steps to configure auditing support for.]]></summary>
+  </entry>
+  <entry>
+    <title>Frontier Transformation in local government: The City of Barrie</title>
+    <link href="https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129324</id>
+    <updated>2026-12-08T16:00:00+00:00</updated>
+    <published>2026-12-08T16:00:00+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/">Frontier Transformation in local government: The City of Barrie</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>AI safety can’t wait—We need bold action now to protect the public</title>
+    <link href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129381</id>
+    <updated>2026-12-08T14:15:00+00:00</updated>
+    <published>2026-12-08T14:15:00+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>Microsoft outlines five urgent steps to strengthen AI safety, prevent misuse, advance regulation, and protect the public through global collaboration.</p>
+<p>The post <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">AI safety can&#8217;t wait—We need bold action now to protect the public</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Secure by design: Keep your data in your tenant with SharePoint Embedded – Part 1</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26607</id>
+    <updated>2026-12-08T14:00:48+00:00</updated>
+    <published>2026-12-08T14:00:48+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>When a software vendor (ISV) tells you their application &#8220;stores documents in SharePoint Embedded,&#8221; the first questions from a security team are predictable. Where does our data live? Can the ISV see it? Could another one of the ISV&#8217;s customers reach it? What are we consenting to, and how do we take it back?  The [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded/">Secure by design: Keep your data in your tenant with SharePoint Embedded &#8211; Part 1</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Workflows overview (Microsoft Copilot) - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview</id>
+    <updated>2026-12-07T19:04:00+00:00</updated>
+    <published>2026-12-07T19:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn about workflows, their benefits, and how to use them in Microsoft Copilot Studio.]]></summary>
+  </entry>
+  <entry>
+    <title>Announcing the public preview of the Link to Fabric monitoring dashboard</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/2026/12/07/announcing-the-public-preview-of-the-link-to-fabric-monitoring-dashboard/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135804</id>
+    <updated>2026-12-07T15:00:00+00:00</updated>
+    <published>2026-12-07T15:00:00+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>Business teams report that their data isn&#8217;t fresh, but IT teams need visibility into what&#8217;s happening with sync. This has been a recurring customer pain point, and better monitoring has been one of your top requests. The Link to Fabric monitoring dashboard, now in public preview, is our first step toward closing that gap.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/2026/12/07/announcing-the-public-preview-of-the-link-to-fabric-monitoring-dashboard/">Announcing the public preview of the Link to Fabric monitoring dashboard</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft Copilot requirements</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements"/>
+    <id>https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements</id>
+    <updated>2026-12-04T18:34:00+00:00</updated>
+    <published>2026-12-04T18:34:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Microsoft Copilot requirements Summarize this article for me In this article Before you deploy Microsoft Copilot or make Microsoft Copilot Chat available in your organization, review the requirements in this article. Requirements vary based on the Copilot experience and Microsoft 365 app that your users access. Note Microsoft 365 Copilot is now.]]></summary>
+  </entry>
+  <entry>
+    <title>Work Smarter with Microsoft Copilot Chat - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/work-smarter-with-microsoft-365-copilot-chat/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/work-smarter-with-microsoft-365-copilot-chat/</id>
+    <updated>2026-12-04T18:09:00+00:00</updated>
+    <published>2026-12-04T18:09:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Work smarter with Microsoft Copilot Chat Beginner Business User Microsoft Copilot Get started with Microsoft Copilot Chat to prepare a brief from first question to shared result. This module supports learners with or without a Microsoft 365 Copilot add-on license. Important Your experience with Microsoft Copilot Chat may differ from what is ....]]></summary>
+  </entry>
+  <entry>
+    <title>Migrate apps from App Builder</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration"/>
+    <id>https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration</id>
+    <updated>2026-12-04T01:18:00+00:00</updated>
+    <published>2026-12-04T01:18:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to migrate App Builder apps to Copilot Cowork with one-click migration or rebuild them manually in Copilot Cowork or Apps in Copilot Studio.]]></summary>
+  </entry>
+  <entry>
+    <title>Quotas and limits - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas</id>
+    <updated>2026-12-04T01:04:00+00:00</updated>
+    <published>2026-12-04T01:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Quota per Dataverse environment Tenant billing capability 50 RPM / 1,000 RPH 1-10 prepaid message packs 80 RPM / 1,600 RPH 11-50 prepaid message packs 100 RPM / 2,000 RPH 51 - 150 prepaid message packs +1 RPM / +20 RPH Each extra 10 prepaid message packs above 150 10 RPM / 200 RPH Trial or developer environments 100 RPM / 2,000 RPH Pay-as-you-go.]]></summary>
+  </entry>
+  <entry>
+    <title>HTML widgets in Teams: give your agent a canvas, not just a reply</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26581</id>
+    <updated>2026-12-03T23:38:43+00:00</updated>
+    <published>2026-12-03T23:38:43+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>HTML widgets, now in public preview, let your Teams agent show live, interactive views like maps, charts, forms and tables right inside the conversation. Built on the open MCP Apps standard, they call your Teams agent's tools, update in place and run securely in a sandbox.</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/">HTML widgets in Teams: give your agent a canvas, not just a reply</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>How do you scale employee-built AI agents across the business? Lessons from BDO USA</title>
+    <link href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129214</id>
+    <updated>2026-12-03T16:00:00+00:00</updated>
+    <published>2026-12-03T16:00:00+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/">How do you scale employee-built AI agents across the business? Lessons from BDO USA</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft Copilot in Power BI and Fabric (preview) - Microsoft Fabric</title>
+    <link href="https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric"/>
+    <id>https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric</id>
+    <updated>2026-12-03T12:03:00+00:00</updated>
+    <published>2026-12-03T12:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how Microsoft Copilot in Power BI and Microsoft Fabric helps users ask questions about data, incorporate Microsoft 365 context, and work across supported experiences.]]></summary>
+  </entry>
+  <entry>
+    <title>Fabric IQ in Microsoft 365 Copilot Chat - Microsoft Fabric</title>
+    <link href="https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview"/>
+    <id>https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview</id>
+    <updated>2026-12-03T12:03:00+00:00</updated>
+    <published>2026-12-03T12:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to ask Microsoft 365 Copilot questions grounded in your Power BI data using Fabric IQ.]]></summary>
+  </entry>
+  <entry>
+    <title>Search and Request ServiceNow Catalog Items Inside Microsoft 365 Copilot with Copilot UX Components</title>
+    <link href="https://microsoft.github.io/mcscatblog/posts/copilot-ux-components-servicenow/"/>
+    <id>https://microsoft.github.io/mcscatblog/posts/copilot-ux-components-servicenow/</id>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <author><name>The Custom Engine</name></author>
+    <summary type="html"><![CDATA[Let users find ServiceNow catalog items by describing what they need, then complete and submit a request form generated from the item's ServiceNow definition inside Microsoft 365 Copilot, using a Copilot connector and an SPFx-based Copilot UX component that SharePoint hosts.]]></summary>
+  </entry>
+  <entry>
+    <title>Copilot in Power Automate - Power Automate</title>
+    <link href="https://learn.microsoft.com/en-us/power-automate/copilot-overview"/>
+    <id>https://learn.microsoft.com/en-us/power-automate/copilot-overview</id>
+    <updated>2026-12-02T19:04:00+00:00</updated>
+    <published>2026-12-02T19:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Copilot in Power Automate Summarize this article for me In this article Copilot features and integrations in Power Automate help you adopt automation, analyze processes, and work with flows using natural language.  ...Process Mining process analytics helps you generate process insights through natural languageCopilot in Process Mining ingestion.]]></summary>
+  </entry>
+  <entry>
+    <title>From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026</title>
+    <link href="https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55651</id>
+    <updated>2026-12-02T17:00:00+00:00</updated>
+    <published>2026-12-02T17:00:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/">From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Security Copilot in Intune features overview - Microsoft Intune</title>
+    <link href="https://learn.microsoft.com/en-us/intune/copilot/"/>
+    <id>https://learn.microsoft.com/en-us/intune/copilot/</id>
+    <updated>2026-12-01T18:35:00+00:00</updated>
+    <published>2026-12-01T18:35:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Microsoft Security Copilot in Intune is an AI platform. It can help you create policies, get information about existing policies, and show more details on specific settings, including their impacts on users and devices. You can also use Copilot to troubleshoot device issues and query devices.]]></summary>
+  </entry>
+  <entry>
+    <title>AI adoption takes a culture of change, not just training</title>
+    <link href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=128955</id>
+    <updated>2026-12-01T16:00:00+00:00</updated>
+    <published>2026-12-01T16:00:00+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>Three lessons from organizations building a culture of continuous learning, broad participation, and clear ownership to drive lasting change.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/">AI adoption takes a culture of change, not just training</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Accelerate SharePoint Embedded development with coding agents</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26538</id>
+    <updated>2026-12-01T14:00:38+00:00</updated>
+    <published>2026-12-01T14:00:38+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>SharePoint Embedded gives developers API-first document storage and Microsoft 365 collaboration capabilities for custom applications. With the SharePoint Embedded MCP server (preview), which uses the Model Context Protocol (MCP), a coding agent can assist you from idea to working proof of concept by helping plan the architecture, scaffold the app, connect services, test APIs, and [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/">Accelerate SharePoint Embedded development with coding agents</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Inside the Copilot &amp; Agents Bootcamp: Every Session and Lab, Ready for You to Run</title>
+    <link href="https://microsoft.github.io/mcscatblog/posts/copilot-agents-bootcamp/"/>
+    <id>https://microsoft.github.io/mcscatblog/posts/copilot-agents-bootcamp/</id>
+    <updated>2026-12-01T05:55:11+00:00</updated>
+    <published>2026-11-21T00:00:00+00:00</published>
+    <author><name>The Custom Engine</name></author>
+    <summary type="html"><![CDATA[A guided tour of the refreshed Copilot & Agents Bootcamp: the Chat-to-Cowork-to-Copilot Studio narrative, the full three-day agenda with links to every module and lab, and how to run it in your own organization with help from CAT.]]></summary>
+  </entry>
+  <entry>
+    <title>Come build an AI teammate for Teams with us this December</title>
+    <link href="https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/"/>
+    <id>https://devblogs.microsoft.com/microsoft365dev/?p=26563</id>
+    <updated>2026-11-30T22:59:48+00:00</updated>
+    <published>2026-11-30T22:59:48+00:00</published>
+    <author><name>Microsoft 365 Developer Blog</name></author>
+    <summary type="html"><![CDATA[<p>Code along with the Teams Agent Platform team in three live sessions this December, then book time with our engineers whenever you need a hand. This December, we want to build with you. Most agents start in a 1:1 chat, but the real value shows up when your agent joins a channel or group chat [&#8230;]</p>
+<p>The post <a href="https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions/">Come build an AI teammate for Teams with us this December</a> appeared first on <a href="https://devblogs.microsoft.com/microsoft365dev">Microsoft 365 Developer Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Agents overview - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-overview"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-overview</id>
+    <updated>2026-11-27T19:03:00+00:00</updated>
+    <published>2026-11-27T19:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Agents overview Summarize this article for me In this article Agents in Microsoft Copilot Studio are AI-powered assistants that understand your business context and take action on your behalf. You build agents on one of three harnesses: the Microsoft Copilot harness for reasoning-heavy, multistep work, the Customer Conversation harness for.]]></summary>
+  </entry>
+  <entry>
+    <title>Do inconsistent docs hurt AI coding agents?</title>
+    <link href="https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/"/>
+    <id>https://devblogs.microsoft.com/?p=22768</id>
+    <updated>2026-11-25T11:46:06+00:00</updated>
+    <published>2026-11-25T11:46:06+00:00</published>
+    <author><name>Microsoft for Developers</name></author>
+    <summary type="html"><![CDATA[<p>Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.</p>
+<p>The post <a href="https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/">Do inconsistent docs hurt AI coding agents?</a> appeared first on <a href="https://devblogs.microsoft.com">Microsoft for Developers</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Is “sort by impact” just vibes?</title>
+    <link href="https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/"/>
+    <id>https://devblogs.microsoft.com/?p=22760</id>
+    <updated>2026-11-24T15:23:13+00:00</updated>
+    <published>2026-11-24T15:23:13+00:00</published>
+    <author><name>Microsoft for Developers</name></author>
+    <summary type="html"><![CDATA[<p>You ask an agent for your top five, sorted by impact, and it hands you a confident list. But you never said what impact means, so what did the agent actually sort by? We ran four models through the same lists 1,500 times to find out, and what we found should change how you ask for a ranking.</p>
+<p>The post <a href="https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/">Is &#8220;sort by impact&#8221; just vibes?</a> appeared first on <a href="https://devblogs.microsoft.com">Microsoft for Developers</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Now available: Cross-region Link to Fabric and Update connection</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/2026/11/24/now-available-cross-region-link-to-fabric-and-update-connection/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135788</id>
+    <updated>2026-11-24T15:00:00+00:00</updated>
+    <published>2026-11-24T15:00:00+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>Link to Fabric helps customers bring Microsoft Dataverse data into Fabric without building and maintaining complex data pipelines. Today, we are announcing two updates that make creating and managing these links simpler and more resilient: • Cross-region Link to Fabric: Connect any Dataverse region to any Microsoft Fabric region.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/2026/11/24/now-available-cross-region-link-to-fabric-and-update-connection/">Now available: Cross-region Link to Fabric and Update connection</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Do AI coding agents struggle with non-REST APIs?</title>
+    <link href="https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/"/>
+    <id>https://devblogs.microsoft.com/?p=22747</id>
+    <updated>2026-11-23T10:25:28+00:00</updated>
+    <published>2026-11-23T10:25:28+00:00</published>
+    <author><name>Microsoft for Developers</name></author>
+    <summary type="html"><![CDATA[<p>Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style.</p>
+<p>The post <a href="https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/">Do AI coding agents struggle with non-REST APIs?</a> appeared first on <a href="https://devblogs.microsoft.com">Microsoft for Developers</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Enable Fabric Copilot for Power BI - Power BI</title>
+    <link href="https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-enable-power-bi"/>
+    <id>https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-enable-power-bi</id>
+    <updated>2026-11-20T22:09:00+00:00</updated>
+    <published>2026-11-20T22:09:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Enable Fabric Copilot for Power BI Summarize this article for me In this article Applies to: ✅ Power BI Desktop and Power BI service Learn how to enable Fabric Copilot for Power BI in your organizational tenant. This article explains how to enable Copilot in your tenant, start using Copilot in the Power BI service, and start using Copilot in Power.]]></summary>
+  </entry>
+  <entry>
+    <title>Prepare Your Data for AI to Improve Copilot Results (Preview) - Power BI</title>
+    <link href="https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-prepare-data-ai"/>
+    <id>https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-prepare-data-ai</id>
+    <updated>2026-11-20T22:09:00+00:00</updated>
+    <published>2026-11-20T22:09:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Prepare your data for AI to improve Copilot results (preview) Summarize this article for me In this article Use Prep data for AI in Power BI to improve Copilot response quality before sharing reports. This article explains how to prepare a semantic model by using AI data schemas, verified answers, and AI instructions to reduce ambiguity and.]]></summary>
+  </entry>
+  <entry>
+    <title>Discover and review Power Pages sites with Power Platform inventory (public preview)</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135742</id>
+    <updated>2026-11-20T07:08:22+00:00</updated>
+    <published>2026-11-20T07:08:22+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>Support for Power Pages sites in Power Platform inventory is now in public preview. Administrators can now discover and review sites across environments in one place, alongside apps, flows, and agents.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/">Discover and review Power Pages sites with Power Platform inventory (public preview)</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Get started with Copilot in SharePoint - SharePoint in Microsoft 365</title>
+    <link href="https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-get-started"/>
+    <id>https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-get-started</id>
+    <updated>2026-11-20T01:04:00+00:00</updated>
+    <published>2026-11-20T01:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to set up Copilot in SharePoint.]]></summary>
+  </entry>
+  <entry>
+    <title>Use Copilot Cowork to dig deep into your Power Platform credit consumption data</title>
+    <link href="https://microsoft.github.io/mcscatblog/posts/copilot-cowork-credit-analysis/"/>
+    <id>https://microsoft.github.io/mcscatblog/posts/copilot-cowork-credit-analysis/</id>
+    <updated>2026-11-20T00:00:00+00:00</updated>
+    <published>2026-11-20T00:00:00+00:00</published>
+    <author><name>The Custom Engine</name></author>
+    <summary type="html"><![CDATA[Use the Power Platform Admin plugin in Copilot Cowork to explore Copilot Credit consumption by environment, create charts, and plan recurring reports.]]></summary>
+  </entry>
+  <entry>
+    <title>Set up usage-based billing for Copilot Credits</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-setup"/>
+    <id>https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-setup</id>
+    <updated>2026-11-19T17:27:00+00:00</updated>
+    <published>2026-11-19T17:27:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to set up usage-based billing, configure model profiles, and select billing methods for Copilot Credits.]]></summary>
+  </entry>
+  <entry>
+    <title>Secure &amp; Governed Data Foundation for Microsoft Copilot - Foundational Deployment Guidance</title>
+    <link href="https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance"/>
+    <id>https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance</id>
+    <updated>2026-11-19T17:27:00+00:00</updated>
+    <published>2026-11-19T17:27:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Use this deployment blueprint to help configure a secure environment for Microsoft Copilot.]]></summary>
+  </entry>
+  <entry>
+    <title>Configure Copilot features in the help pane</title>
+    <link href="https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/copilot-enable-help-pane"/>
+    <id>https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/copilot-enable-help-pane</id>
+    <updated>2026-11-19T01:06:00+00:00</updated>
+    <published>2026-11-19T01:06:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to configure Copilot experiences, knowledge filters, prompts, and agents in the Copilot help pane.]]></summary>
+  </entry>
+  <entry>
+    <title>Turn AI ambition into real business value with Power Platform</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135681</id>
+    <updated>2026-11-18T19:00:00+00:00</updated>
+    <published>2026-11-18T19:00:00+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>At Microsoft Ignite 2026, see how Power Platform helps you put AI to work without starting over.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform/">Turn AI ambition into real business value with Power Platform </a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Official Microsoft Power Platform documentation - Power Platform</title>
+    <link href="https://learn.microsoft.com/en-us/power-platform/"/>
+    <id>https://learn.microsoft.com/en-us/power-platform/</id>
+    <updated>2026-11-18T07:04:00+00:00</updated>
+    <published>2026-11-18T07:04:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[...Power Automate videos Power BI Power BI documentation Power BI training Power BI videos Power Pages Power Pages documentation Power Pages training Power Pages videos Power Platform capabilities Extend your solutions with AI Builder, connectors, CopilotAI Builder Connectors Copilots and generative AI Microsoft Dataverse Power Fx Power Platform.]]></summary>
+  </entry>
+  <entry>
+    <title>Azure Copilot</title>
+    <link href="https://learn.microsoft.com/en-us/azure/copilot/"/>
+    <id>https://learn.microsoft.com/en-us/azure/copilot/</id>
+    <updated>2026-11-17T19:56:00+00:00</updated>
+    <published>2026-11-17T19:56:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Manage operations from cloud to edge with an AI assistant.]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft and Oracle bring agentic AI into flow of enterprise work</title>
+    <link href="https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55303</id>
+    <updated>2026-11-17T18:35:00+00:00</updated>
+    <published>2026-11-17T18:35:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>Our new integrations let AI agents reason across Oracle’s business-critical data.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/">Microsoft and Oracle bring agentic AI into flow of enterprise work</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations</title>
+    <link href="https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55161</id>
+    <updated>2026-11-17T18:35:00+00:00</updated>
+    <published>2026-11-17T18:35:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’re fundamentally improving agent speed, security, and unit economics.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/">Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI</title>
+    <link href="https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55004</id>
+    <updated>2026-11-17T18:35:00+00:00</updated>
+    <published>2026-11-17T18:35:00+00:00</published>
+    <author><name>Microsoft Azure Blog</name></author>
+    <summary type="html"><![CDATA[<p>At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/">Microsoft Ignite 2026: What&#8217;s new in Azure, the platform purpose-built for AI</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Continuous improvement comes to Microsoft Foundry</title>
+    <link href="https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55141</id>
+    <updated>2026-11-17T18:15:00+00:00</updated>
+    <published>2026-11-17T18:15:00+00:00</published>
+    <author><name>Azure OpenAI | Microsoft Azure Blog | Microsoft Azure</name></author>
+    <summary type="html"><![CDATA[<p>Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/">Continuous improvement comes to Microsoft Foundry</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent</title>
+    <link href="https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/"/>
+    <id>https://azure.microsoft.com/en-us/blog/?p=55320</id>
+    <updated>2026-11-17T18:05:00+00:00</updated>
+    <published>2026-11-17T18:05:00+00:00</published>
+    <author><name>GitHub Copilot | Microsoft Azure Blog | Microsoft Azure</name></author>
+    <summary type="html"><![CDATA[<p>Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/">Introducing the new Microsoft IQ: Putting your organization&#8217;s intelligence to work in every agent</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Security and governance - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance</id>
+    <updated>2026-11-17T01:03:00+00:00</updated>
+    <published>2026-11-17T01:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Key concepts - Copilot Studio security and governance Summarize this article for me In this article Copilot Studio follows a number of security and governance controls and processes, including geographic data residency, data loss prevention (DLP), multiple standards certifications, regulatory compliance, environment routing, and regional.]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft 365 Copilot APIs Overview</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/copilot-apis-overview"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/copilot-apis-overview</id>
+    <updated>2026-11-16T23:05:00+00:00</updated>
+    <published>2026-11-16T23:05:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Microsoft 365 Copilot APIs overview Summarize this article for me In this article The Microsoft 365 Copilot APIs enable you to securely access Microsoft 365 Copilot capabilities in your own applications and custom engine agents, while aligning with compliance standards of Microsoft 365. Whether you're building a custom engine agent for Microsoft.]]></summary>
+  </entry>
+  <entry>
+    <title>Microsoft 365 Copilot connectors overview</title>
+    <link href="https://learn.microsoft.com/en-us/plugins/overview-copilot-connector"/>
+    <id>https://learn.microsoft.com/en-us/plugins/overview-copilot-connector</id>
+    <updated>2026-11-16T22:57:00+00:00</updated>
+    <published>2026-11-16T22:57:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Extend the knowledge in Microsoft 365 Copilot with Copilot connectors.]]></summary>
+  </entry>
+  <entry>
+    <title>Agent Builder overview</title>
+    <link href="https://learn.microsoft.com/en-us/plugins/agent-builder"/>
+    <id>https://learn.microsoft.com/en-us/plugins/agent-builder</id>
+    <updated>2026-11-16T22:57:00+00:00</updated>
+    <published>2026-11-16T22:57:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to use Agent Builder to build declarative agents for Microsoft 365 Copilot.]]></summary>
+  </entry>
+  <entry>
+    <title>Using advanced GitHub Copilot features - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/advanced-github-copilot/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/advanced-github-copilot/</id>
+    <updated>2026-11-16T08:28:00+00:00</updated>
+    <published>2026-11-16T08:28:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Use advanced features of GitHub Copilot with Visual Studio Code to make changes and updates to a Python application.]]></summary>
+  </entry>
+  <entry>
+    <title>Get started with Microsoft Copilot Studio - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/modules/power-virtual-agents-bots/"/>
+    <id>https://learn.microsoft.com/en-us/training/modules/power-virtual-agents-bots/</id>
+    <updated>2026-11-13T18:16:00+00:00</updated>
+    <published>2026-11-13T18:16:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Get started with Microsoft Copilot Studio Beginner Intermediate Functional Consultant Developer App Maker Microsoft Copilot Microsoft Copilot Studio Microsoft Copilot Studio is a graphical, low-code studio for building and managing agents and workflows. In this module, you explore the three agent harnesses and compare the classic, now called.]]></summary>
+  </entry>
+  <entry>
+    <title>Design and Configure Agents in Microsoft Copilot Studio (Microsoft Copilot) - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/paths/design-configure-agents-github-copilot-copilot-studio/"/>
+    <id>https://learn.microsoft.com/en-us/training/paths/design-configure-agents-github-copilot-copilot-studio/</id>
+    <updated>2026-11-13T18:16:00+00:00</updated>
+    <published>2026-11-13T18:16:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Design and configure agents in Microsoft Copilot Studio (Microsoft Copilot) At a glance Level Intermediate Skill &nbsp; Product Microsoft Copilot Studio Role App Maker Functional Consultant Subject Artificial intelligence Automation Plan and configure agents powered by the Microsoft Copilot harness in Microsoft Copilot Studio. Plan and configure.]]></summary>
+  </entry>
+  <entry>
+    <title>Connect to Microsoft Copilot Studio with MCP - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp</id>
+    <updated>2026-11-12T19:07:00+00:00</updated>
+    <published>2026-11-12T19:07:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Connect to Microsoft Copilot Studio with MCP Summarize this article for me In this article Microsoft Copilot Studio MCP brings Copilot Studio tools into Model Context Protocol (MCP)-compatible CLIs, developer tools, and agentic interfaces.  ...ntry point for working across the agent and automation lifecycle,MCP is an open standard for connecting.]]></summary>
+  </entry>
+  <entry>
+    <title>Agent flows overview - Microsoft Copilot Studio</title>
+    <link href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview"/>
+    <id>https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview</id>
+    <updated>2026-11-12T19:07:00+00:00</updated>
+    <published>2026-11-12T19:07:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn about agent flows, their benefits, and how to use them in Microsoft Copilot Studio.]]></summary>
+  </entry>
+  <entry>
+    <title>Call Microsoft Copilot Studio agents from Power Automate - Power Automate</title>
+    <link href="https://learn.microsoft.com/en-us/power-automate/call-copilot-studio-agent"/>
+    <id>https://learn.microsoft.com/en-us/power-automate/call-copilot-studio-agent</id>
+    <updated>2026-11-12T19:03:00+00:00</updated>
+    <published>2026-11-12T19:03:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Learn how to call Copilot Studio agents from Power Automate or use them in Copilot Studio workflows, based on the agent harness.]]></summary>
+  </entry>
+  <entry>
+    <title>From AI ambition to business impact</title>
+    <link href="https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129044</id>
+    <updated>2026-11-12T17:03:22+00:00</updated>
+    <published>2026-11-12T17:03:22+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots.</p>
+<p>The post <a href="https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/">From AI ambition to business impact</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Scaling AI value without losing control: Lessons from Frontier Firms</title>
+    <link href="https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/"/>
+    <id>https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129031</id>
+    <updated>2026-11-12T16:27:13+00:00</updated>
+    <published>2026-11-12T16:27:13+00:00</published>
+    <author><name>The Microsoft Cloud Blog</name></author>
+    <summary type="html"><![CDATA[<p>Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC, commissioned by Microsoft, set out to explain. In our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28 industries shared what it takes to maximize value as AI scales.</p>
+<p>The post <a href="https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/">Scaling AI value without losing control: Lessons from Frontier Firms</a> appeared first on <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog">The Microsoft Cloud Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Act faster: hourly alerts for your critical flows, apps, and agents</title>
+    <link href="https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/"/>
+    <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135582</id>
+    <updated>2026-11-11T17:00:00+00:00</updated>
+    <published>2026-11-11T17:00:00+00:00</published>
+    <author><name>Microsoft Power Platform Blog</name></author>
+    <summary type="html"><![CDATA[<p>Spot performance and reliability issues sooner with hourly alerts in Monitor. By checking supported health metrics hourly instead of daily, these alerts help your team identify issues across apps, flows, and agents—and respond faster when thresholds are breached.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/">Act faster: hourly alerts for your critical flows, apps, and agents</a> appeared first on <a href="https://www.microsoft.com/en-us/power-platform/blog">Microsoft Power Platform Blog</a>.</p>]]></summary>
+  </entry>
+  <entry>
+    <title>Create agents with the Microsoft Copilot harness in Microsoft Copilot Studio - Training</title>
+    <link href="https://learn.microsoft.com/en-us/training/paths/create-agents-github-copilot-harness-copilot-studio/"/>
+    <id>https://learn.microsoft.com/en-us/training/paths/create-agents-github-copilot-harness-copilot-studio/</id>
+    <updated>2026-11-11T00:17:00+00:00</updated>
+    <published>2026-11-11T00:17:00+00:00</published>
+    <author><name>Microsoft Learn - &quot;Copilot&quot;</name></author>
+    <summary type="html"><![CDATA[Create and extend agents powered by the Microsoft Copilot harness in Microsoft Copilot Studio. PL-7008]]></summary>
+  </entry>
+</feed>
